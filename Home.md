@@ -2,4 +2,4 @@
 
 # Unused Node Cleaner
 
-"Unused Node Cleaner" allows you to clean your blueprints from unused nodes that someone left somewhere and are still there to just distract you.
+Clean your blueprint graph from unused nodes in one click.
