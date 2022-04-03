@@ -11,7 +11,8 @@ While enabled the nodes that are not connected to any execution path (and their 
 
 ![Hide Unused Demo](https://user-images.githubusercontent.com/521864/161405145-76f4990b-11bb-4204-b2d0-12436bb20059.gif)
 
-In the gif above this text, you will see that after toggling on the "Hide Unused", some nodes become darker. Those nodes are the ones that are not connected to any execution path. As you edit the graph, the nodes are updated in real time to give you a preview of all currently connected nodes.
+In the gif above this text, you will see that after toggling on the "Hide Unused", some nodes become darker. 
+Those nodes are the ones that are not connected to any execution path. As you edit the graph, the nodes are updated in real time to give you a preview of all currently connected nodes.
 
 # Clean Graph
 Clean all unused nodes in the current blueprint graph.
