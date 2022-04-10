@@ -20,14 +20,6 @@ We will investigate if there is another way to do the same without interfering w
 
 The "Material Editor" and the "Behaviour Tree Editor" are currently not supported. If you find any other editor that doesn't have the plugin buttons, please open a new [Bug Report](https://github.com/Urkaz/UnusedNodeCleaner/issues/new?assignees=Urkaz&labels=bug%2C+pending&template=bug_report.md&title=).
 
-## Unreal Engine 5 support?
-
-Yes! The plugin is already prepared to work in Unreal Engine 5, but the Unreak Marketplace doesn't allow the upload of plugins for it.
-
-If you want to install it on UE5 and you use the source version of the engine, just copy the plugin folder to your UE5 plugins folder (it should be in `<rootfolder>\Engine\Plugins\Marketplace\UnusedNodeCleaner`) and it should work!
-
-To prevent the engine ask you about loading an outdated plugin eacn time you launch it, open the `UnusedNodeCleaner.uplugin` file with your prefered text editor and change the line `"EngineVersion": "4.27.0",` to `"EngineVersion": "5.0.0",`.
-
 ## The compilation of the plugin fail...
 
 Please open a new [Bug Report](https://github.com/Urkaz/UnusedNodeCleaner/issues/new?assignees=Urkaz&labels=bug%2C+pending&template=bug_report.md&title=) with all the details.
