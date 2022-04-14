@@ -1,14 +1,9 @@
+
 # Frequently Asked Questions
 
 ## How to enable the plugin
 
 Open Unreal Engine, click on `Edit > Plugins` and search for "Unused Node Cleaner". Check the `Enabled` checkbox and restart the engine.
-
-## How can I make Unused Node Cleaner to be applied on every project?
-
-Find the plugin installation folder (it should be something like `C:\Program Files\Epic Games\UE_4.27\Engine\Plugins\Marketplace\UnusedNodeCleaner`.
-
-Open the `UnusedNodeCleaner.uplugin` file with your prefered text editor and add `"EnabledByDefault": true,` below the line `"Installed": true,`.
 
 ## Why can't I use the "Hide unrelated" Unreal feature while using the "Hide unused" feature from the plugin?
 
@@ -16,11 +11,29 @@ The plugin uses the same engine functionality to fade out the unused nodes as fo
 
 We will investigate if there is another way to do the same without interfering with the "Hide unrelated" Unreal feature.
 
+## Something is wrong with my Composite Nodes (Collapsed Graphs)
+
+Composite Nodes add different extra levels of complexity to the graphs, adding graphs inside graphs, inside anorher graphs, etc. For this reason, the results obtained when using the plugin may not be optimal if the Composite Nodes mix differente execution paths, events or variable routes.
+
+The plugin follow these rules when analyzing Composite Nodes:
+
+* A Composite Node will never be removed if its graph or another Composite node inside contain an Event Node.
+* If a Composite Node doesn't have some Exec pin (in or out), it is treated as a function node (blue nodes) and it should follow the same rules.
+* If a Composite Node doesn't have Exec pins, it is treated as a pure node (green nodes) and it should follow the same rules.
+
+If you see any Composite Node breaking some of the rules above or some other bug, please open a new [Bug Report](https://github.com/Urkaz/UnusedNodeCleaner/issues/new?assignees=Urkaz&labels=bug%2C+pending&template=bug_report.md&title=) with a screenshot of the Composite Node with all the input and output pins, and a detailed information of its contents.
+
+## How can I make "Unused Node Cleaner" to be enabled by default on every project?
+
+Find the plugin installation folder (it should be something like `C:\Program Files\Epic Games\UE_4.27\Engine\Plugins\Marketplace\UnusedNodeCleaner`.
+
+Open the `UnusedNodeCleaner.uplugin` file with your prefered text editor and add `"EnabledByDefault": true,` below the line `"Installed": true,`.
+
 ## I have the plugin enabled but the buttons are not there?
 
-The "Material Editor" and the "Behaviour Tree Editor" are currently not supported. If you find any other editor that doesn't have the plugin buttons, please open a new [Bug Report](https://github.com/Urkaz/UnusedNodeCleaner/issues/new?assignees=Urkaz&labels=bug%2C+pending&template=bug_report.md&title=).
+The "Material Editor", "Behaviour Tree Editor" and "Niagara Editor" are currently not supported. If you find any other editor that doesn't have the plugin buttons, please open a new [Bug Report](https://github.com/Urkaz/UnusedNodeCleaner/issues/new?assignees=Urkaz&labels=bug%2C+pending&template=bug_report.md&title=).
 
-## The compilation of the plugin fail...
+## The plugin fails to compile...
 
 Please open a new [Bug Report](https://github.com/Urkaz/UnusedNodeCleaner/issues/new?assignees=Urkaz&labels=bug%2C+pending&template=bug_report.md&title=) with all the details.
 
