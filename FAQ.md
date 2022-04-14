@@ -1,4 +1,5 @@
 
+
 # Frequently Asked Questions
 
 ## How to enable the plugin
@@ -20,8 +21,11 @@ The plugin follow these rules when analyzing Composite Nodes:
 * A Composite Node will never be removed if its graph or another Composite node inside contain an Event Node.
 * If a Composite Node doesn't have some Exec pin (in or out), it is treated as a function node (blue nodes) and it should follow the same rules.
 * If a Composite Node doesn't have Exec pins, it is treated as a pure node (green nodes) and it should follow the same rules.
+* If a Composite Node is considered as unused, the Node with all subgraphs will be removed, otherwhise the Node and its contents won't be affected by any operation.
 
 If you see any Composite Node breaking some of the rules above or some other bug, please open a new [Bug Report](https://github.com/Urkaz/UnusedNodeCleaner/issues/new?assignees=Urkaz&labels=bug%2C+pending&template=bug_report.md&title=) with a screenshot of the Composite Node with all the input and output pins, and a detailed information of its contents.
+
+**NOTE**: Even if the graph doesn't have Composite Nodes, we always recommend previewing the execution paths by toggling on "Hide Unused" before using "Clean Graph".
 
 ## How can I make "Unused Node Cleaner" to be enabled by default on every project?
 
