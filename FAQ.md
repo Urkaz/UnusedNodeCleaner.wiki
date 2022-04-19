@@ -35,7 +35,7 @@ Open the `UnusedNodeCleaner.uplugin` file with your prefered text editor and add
 
 ## I have the plugin enabled but the buttons are not there?
 
-The "Material Editor", "Behaviour Tree Editor" and "Niagara Editor" are currently not supported. If you find any other editor that doesn't have the plugin buttons, please open a new [Bug Report](https://github.com/Urkaz/UnusedNodeCleaner/issues/new?assignees=Urkaz&labels=bug%2C+pending&template=bug_report.md&title=).
+The "Behaviour Tree Editor", "Niagara Editor" and "Anim Graphs" from "Animation Blueprints" are currently not supported, but they may receive suppport in future updates. If you find any other editor that doesn't have the plugin buttons or they doesn't work, please open a new [Bug Report](https://github.com/Urkaz/UnusedNodeCleaner/issues/new?assignees=Urkaz&labels=bug%2C+pending&template=bug_report.md&title=).
 
 ## The plugin fails to compile...
 
