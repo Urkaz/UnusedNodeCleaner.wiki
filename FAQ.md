@@ -12,7 +12,7 @@ The plugin uses the same engine functionality to fade out the unused nodes as fo
 
 We will investigate if there is another way to do the same without interfering with the "Hide unrelated" Unreal feature.
 
-## Something is wrong with my Composite Nodes (Collapsed Graphs)
+## A note regarding Composite Nodes (aka Collapsed Graphs)
 
 Composite Nodes add different extra levels of complexity to the graphs, adding graphs inside graphs, inside anorher graphs, etc. For this reason, the results obtained when using the plugin may not be optimal if the Composite Nodes mix differente execution paths, events or variable routes.
 
