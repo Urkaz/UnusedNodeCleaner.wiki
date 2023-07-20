@@ -29,9 +29,9 @@ UE 4.27 or less | Uncharted territory, but it should work with the same limitati
 This version only supported the most basic Blueprint Graphs.
 Engine Version  | Notes
 --------------- | -----------------------------------------
-UE 4.25-5.3     | Full support.
-UE 4.26         | Full support. The Marketplace has v1.4, but v1.5 can be obtained using a different Engine version. Read the section below.
-UE 4.25         | Full support. Not available on the Marketplace, v1.5 can be obtained using a different Engine version. Read the section below.
+UE 4.25-5.3     | ---
+UE 4.26         | The Marketplace has v1.4, but v1.5 can be obtained using a different Engine version. Read the section below.
+UE 4.25         | Not available on the Marketplace, v1.5 can be obtained using a different Engine version. Read the section below.
 UE 4.24 or less | Uncharted territory.
 
 ## Downloading and using the plugin in an old Engine version
