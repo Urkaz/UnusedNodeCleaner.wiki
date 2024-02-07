@@ -2,13 +2,14 @@
 
 This table shows each Engine version's plugin version uploaded to the Marketplace. Read below for more info on each version.
 
-Engine Version | Marketplace Version | Last Supported Version
+Engine Version | Marketplace Version | Last Known Supported Version
 -------------- | ------------------- | ----------------------
+UE 5.4         | ?                   | ?
 UE 5.3         | v2.1                | v2.1
 UE 5.2         | v2.1                | v2.1
 UE 5.1         | v2.1                | v2.1
 UE 5.0         | v2.0                | v2.1
-UE 4.27        | v1.5                | v1.5
+UE 4.27        | v1.5                | v2.1
 UE 4.26        | v1.4                | v1.5
 UE 4.25        | ---                 | v1.5
 Older          | ---                 | ---
@@ -21,8 +22,9 @@ Newer plugin versions may work with older engine versions (like v2.1 in UE 5.0),
 This version introduced the cleaning of Animation Graphs, State Machines, Behavior Trees, and EQS.
 Engine Version  | Notes
 --------------- | -----------------------------------------
-UE 5.3          | EQS cleaning is unavailable due to an Engine bug ([PR-10628](https://github.com/EpicGames/UnrealEngine/pull/10628)).
-UE 5.0-5.2      | Behavior Tree and EQS cleaning are unavailable due to an Engine bug ([PR-10345](https://github.com/EpicGames/UnrealEngine/pull/10345) & [PR-10628](https://github.com/EpicGames/UnrealEngine/pull/10628)).
+UE 5.4          | EQS cleaning is unavailable using the toolbar due to an Engine bug ([PR-10628](https://github.com/EpicGames/UnrealEngine/pull/10628)).
+UE 5.3          | EQS cleaning is unavailable using the toolbar due to an Engine bug ([PR-10628](https://github.com/EpicGames/UnrealEngine/pull/10628)).
+UE 5.0-5.2      | Behavior Tree and EQS cleaning is unavailable using the toolbar due to an Engine bug ([PR-10345](https://github.com/EpicGames/UnrealEngine/pull/10345) & [PR-10628](https://github.com/EpicGames/UnrealEngine/pull/10628)).
 UE 4.27 or less | Uncharted territory, but it should work with the same limitations as 5.0.
 
 ### v1.5
