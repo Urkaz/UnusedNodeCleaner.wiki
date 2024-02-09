@@ -31,8 +31,8 @@ UE 4.27-5.2     | v2.2 🆕       | ✅ | ✅     | ✅        | ✅<sub>1</sub>
 UE 4.26         | v1.5           | ✅ | ✅     | ❌        | ❌                | ❌  | ❌
 UE 4.25 or less | v1.5           | ✅ | ✅     | ❌        | ❌                | ❌  | ❌
 
-* ⚠️<sub>1</sub> -> EQS cleaning is unavailable using the toolbar due to an Engine bug ([PR-10628](https://github.com/EpicGames/UnrealEngine/pull/10628)).
-* ⚠️<sub>2</sub> -> Behavior Tree is unavailable using the toolbar due to an Engine bug ([PR-10345](https://github.com/EpicGames/UnrealEngine/pull/10345)).
+* ⚠️<sub>1</sub> -> EQS cleaning is unavailable using the toolbar due to an Engine bug ([PR-10628](https://github.com/EpicGames/UnrealEngine/pull/10628)). You can still use the keyboard shortcut (Ctrl+Shift+C by default).
+* ⚠️<sub>2</sub> -> Behavior Tree is unavailable using the toolbar due to an Engine bug ([PR-10345](https://github.com/EpicGames/UnrealEngine/pull/10345)). You can still use the keyboard shortcut (Ctrl+Shift+C by default).
 * ✅<sub>1</sub> -> The "Hide Unused" button is displayed in the State Machine editor, but it currently doesn't work.
 
 Newer plugin versions may work with older engine versions (like v2.2 in UE 5.0), even if the Marketplace plugin is outdated or not available for that engine version.
