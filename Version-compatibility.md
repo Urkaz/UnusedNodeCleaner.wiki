@@ -37,9 +37,8 @@ Newer plugin versions may work with older engine versions (like v2.2 in UE 5.0),
 
 ## Downloading and using the plugin for an old Engine version
 
-As mentioned earlier, the Unreal Marketplace only allows uploading Code Plugins for the last three engine versions, making it impossible to update it on earlier versions. You can download the "last known supported version" for your desired Unreal Engine version with a few tricks.
+As mentioned earlier, the Unreal Marketplace only allows uploading Code Plugins for the last three engine versions, making it impossible to update it on earlier versions. You can download the "last known supported version" for your desired Unreal Engine version with a few tricks:
 
-### Downloading the plugin
 1. Go to the first table of this page and find your desired engine version. Take note of the "Last Known Supported Version" for your desired engine version.
 2. In the same table, in the "Marketplace Version" column, find the newest engine version that has the same version as the one you noted in the previous step. You will need this for the next step.
    1. (For example, let's say you are using UE 5.0. The "Last Known Supported Version" for UE 5.0 is v2.2. We take a look at the table and find that UE 5.4 is the newest engine version that has the plugin v2.2 version in the Marketplace)
