@@ -8,12 +8,12 @@ Also, read the next section below for more info on each version.
 
 Engine Version | Marketplace Version | Last Known Supported Version
 -------------- | ------------------- | ----------------------
-UE 5.4         | ---                 | v2.2 🆕
-UE 5.3         | v2.2 🆕             | v2.2 🆕
-UE 5.2         | v2.2 🆕             | v2.2 🆕
-UE 5.1         | v2.2 🆕             | v2.2 🆕
-UE 5.0         | v2.0                | v2.2 🆕
-UE 4.27        | v1.5                | v2.2 🆕
+UE 5.4         | ---                 | v2.3 🆕
+UE 5.3         | v2.2                | v2.3 🆕
+UE 5.2         | v2.2                | v2.3 🆕
+UE 5.1         | v2.2                | v2.3 🆕
+UE 5.0         | v2.0                | v2.3 🆕
+UE 4.27        | v1.5                | v2.3 🆕
 UE 4.26        | v1.4                | v1.5
 UE 4.25        | ---                 | v1.5
 Older          | ---                 | ---
@@ -24,8 +24,8 @@ In the following table, you can see the plugin versions supported on each engine
 
 Engine Version  | Plugin Version | BP  | AnimBP | AnimGraph | StateMachine       | BT  | EQS
 --------------- | -------------- |---- | ------ | --------- | ------------------ | --- | ---
-UE 5.3-5.4      | v2.2 🆕       | ✅ | ✅     | ✅        | ✅<sub>1</sub>    | ✅ | ⚠️<sub>1</sub>
-UE 4.27-5.2     | v2.2 🆕       | ✅ | ✅     | ✅        | ✅<sub>1</sub>    | ⚠️<sub>2</sub> | ⚠️<sub>1</sub>
+UE 5.3-5.4      | v2.3 🆕       | ✅ | ✅     | ✅        | ✅<sub>1</sub>    | ✅ | ⚠️<sub>1</sub>
+UE 4.27-5.2     | v2.3 🆕       | ✅ | ✅     | ✅        | ✅<sub>1</sub>    | ⚠️<sub>2</sub> | ⚠️<sub>1</sub>
 UE 4.25-4.26    | v1.5           | ✅ | ✅     | ❌        | ❌                | ❌  | ❌
 UE 4.24 or less | ---            | ❌ | ❌     | ❌        | ❌                | ❌  | ❌
 
@@ -39,7 +39,7 @@ As mentioned earlier, the Unreal Marketplace only allows uploading Code Plugins 
 
 1. Go to the first table of this page and find your desired engine version. Take note of the "Last Known Supported Version" for your desired engine version.
 2. In the same table, in the "Marketplace Version" column, find the newest engine version that has the same version as the one you noted in the previous step. You will need this for the next step.
-   1. (For example, let's say you are using UE 5.0. The "Last Known Supported Version" for UE 5.0 is v2.2. We take a look at the table again and find that UE 5.4 is the newest engine version that has the plugin v2.2 version in the Marketplace)
+   1. (For example, let's say you are using UE 5.0. The "Last Known Supported Version" for UE 5.0 is v2.3. We take a look at the table again and find that UE 5.4 is the newest engine version that has the v2.2 plugin version in the Marketplace).
 3. Open the Epic Games Launcher and install the Unreal Engine version from step 2. I recommend unchecking all components ("Starting Content", "Source Code", "Debug Symbols", etc) except the "Basic Components (Required)" for a lightweight and fast download.
    1. (Following the same example as before. We install UE 5.4).
 4. Install the plugin in the engine installed in step 3.
