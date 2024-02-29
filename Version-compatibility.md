@@ -22,7 +22,7 @@ Older          | ---                 | ---
 
 In the following table, you can see the plugin versions supported on each engine version, and the features supported on each.
 
-Engine Version  | Plugin Version | BP  | AnimBP | AnimGraph | StateMachine       | BT  | EQS | Project-Wide<br>cleaning
+Engine<br>Version  | Plugin<br>Version | BP  | AnimBP | Anim<br>Graph | State<br>Machine       | BT  | EQS | Project-Wide<br>cleaning
 --------------- | -------------- |---- | ------ | --------- | ------------------ | --- | ---| ---
 UE 5.3-5.4      | v2.3 🆕       | ✅ | ✅     | ✅        | ✅<sub>1</sub>    | ✅ | ⚠️<sub>1</sub> | ✅
 UE 4.27-5.2     | v2.3 🆕       | ✅ | ✅     | ✅        | ✅<sub>1</sub>    | ⚠️<sub>2</sub> | ⚠️<sub>1</sub> | ✅
