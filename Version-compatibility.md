@@ -22,12 +22,12 @@ Older          | ---                 | ---
 
 In the following table, you can see the plugin versions supported on each engine version, and the features supported on each.
 
-Engine Version  | Plugin Version | BP  | AnimBP | AnimGraph | StateMachine       | BT  | EQS
---------------- | -------------- |---- | ------ | --------- | ------------------ | --- | ---
-UE 5.3-5.4      | v2.3 🆕       | ✅ | ✅     | ✅        | ✅<sub>1</sub>    | ✅ | ⚠️<sub>1</sub>
-UE 4.27-5.2     | v2.3 🆕       | ✅ | ✅     | ✅        | ✅<sub>1</sub>    | ⚠️<sub>2</sub> | ⚠️<sub>1</sub>
-UE 4.25-4.26    | v1.5           | ✅ | ✅     | ❌        | ❌                | ❌  | ❌
-UE 4.24 or less | ---            | ❌ | ❌     | ❌        | ❌                | ❌  | ❌
+Engine Version  | Plugin Version | BP  | AnimBP | AnimGraph | StateMachine       | BT  | EQS | Project-Wide<br>cleaning
+--------------- | -------------- |---- | ------ | --------- | ------------------ | --- | ---| ---
+UE 5.3-5.4      | v2.3 🆕       | ✅ | ✅     | ✅        | ✅<sub>1</sub>    | ✅ | ⚠️<sub>1</sub> | ✅
+UE 4.27-5.2     | v2.3 🆕       | ✅ | ✅     | ✅        | ✅<sub>1</sub>    | ⚠️<sub>2</sub> | ⚠️<sub>1</sub> | ✅
+UE 4.25-4.26    | v1.5           | ✅ | ✅     | ❌        | ❌                | ❌  | ❌ | ❌
+UE 4.24 or less | ---            | ❌ | ❌     | ❌        | ❌                | ❌  | ❌ | ❌
 
 * ⚠️<sub>1</sub> -> EQS cleaning is unavailable using the toolbar buttons due to an Engine bug that prevents them from being displayed ([PR-10628](https://github.com/EpicGames/UnrealEngine/pull/10628)). You can still use the keyboard shortcut (Ctrl+Shift+C by default).
 * ⚠️<sub>2</sub> -> Behavior Tree is unavailable using the toolbar buttons due to an Engine bug that prevents them from being displayed ([PR-10345](https://github.com/EpicGames/UnrealEngine/pull/10345)). You can still use the keyboard shortcut (Ctrl+Shift+C by default).
