@@ -11,9 +11,9 @@ Engine Version | Marketplace Version | Last Known Supported Version
 UE 5.4         | v2.4 🆕            | v2.4 🆕
 UE 5.3         | v2.4 🆕            | v2.4 🆕
 UE 5.2         | v2.4 🆕            | v2.4 🆕
-UE 5.1         | v2.3                | v2.3
-UE 5.0         | v2.0                | v2.3
-UE 4.27        | v1.5                | v2.3
+UE 5.1         | v2.3                | v2.4 🆕
+UE 5.0         | v2.0                | v2.4 🆕
+UE 4.27        | v1.5                | v2.4 🆕
 UE 4.26        | v1.4                | v1.5
 UE 4.25        | ---                 | v1.5
 Older          | ---                 | ---
@@ -25,7 +25,7 @@ In the following table, you can see the plugin versions supported on each engine
 Engine<br>Version  | Plugin<br>Version | BP  | AnimBP | Anim<br>Graph | State<br>Machine       | BT  | EQS | Project-Wide<br>cleaning
 --------------- | -------------- |---- | ------ | --------- | ------------------ | --- | ---| ---
 UE 5.3-5.4      | v2.4 🆕       | ✅ | ✅     | ✅        | ✅<sub>1</sub>    | ✅ | ⚠️<sub>1</sub> | ✅
-UE 4.27-5.2     | v2.3           | ✅ | ✅     | ✅        | ✅<sub>1</sub>    | ⚠️<sub>2</sub> | ⚠️<sub>1</sub> | ✅
+UE 4.27-5.2     | v2.4 🆕       | ✅ | ✅     | ✅        | ✅<sub>1</sub>    | ⚠️<sub>2</sub> | ⚠️<sub>1</sub> | ✅
 UE 4.25-4.26    | v1.5           | ✅ | ✅     | ❌        | ❌                | ❌  | ❌ | ❌
 UE 4.24 or less | ---            | ❌ | ❌     | ❌        | ❌                | ❌  | ❌ | ❌
 
