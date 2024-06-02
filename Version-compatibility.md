@@ -8,12 +8,12 @@ Also, read the next section below for more info on each version.
 
 Engine Version | Marketplace Version | Last Known Supported Version
 -------------- | ------------------- | ----------------------
-UE 5.4         | v2.3 🆕            | v2.3 🆕
-UE 5.3         | v2.3 🆕            | v2.3 🆕
-UE 5.2         | v2.3 🆕            | v2.3 🆕
-UE 5.1         | v2.3 🆕            | v2.3 🆕
-UE 5.0         | v2.0                | v2.3 🆕
-UE 4.27        | v1.5                | v2.3 🆕
+UE 5.4         | v2.4 🆕            | v2.4 🆕
+UE 5.3         | v2.4 🆕            | v2.3
+UE 5.2         | v2.4 🆕            | v2.3
+UE 5.1         | v2.3                | v2.3
+UE 5.0         | v2.0                | v2.3
+UE 4.27        | v1.5                | v2.3
 UE 4.26        | v1.4                | v1.5
 UE 4.25        | ---                 | v1.5
 Older          | ---                 | ---
