@@ -42,4 +42,4 @@ Please open a new [Bug Report](https://github.com/Urkaz/UnusedNodeCleaner/issues
 ## How can I help you with the plugin?
 
 If you want to give some feedback or request a new feature, open a new [Feature request](https://github.com/Urkaz/UnusedNodeCleaner/issues/new?assignees=&labels=feature%2C+pending&template=feature_request.md&title=) with all the details.
-Also, recommend the plugin if you like it and write a review in the Unreal Marketplace :)
+Also, recommend the plugin if you like it and write a review :)
