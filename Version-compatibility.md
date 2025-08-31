@@ -6,6 +6,7 @@ Also, read the next section below for more info on each version.
 
 Engine Version | Fab.com Version
 -------------- | -------------------
+UE 5.6         | v2.4 🆕
 UE 5.5         | v2.4 🆕
 UE 5.4         | v2.4 🆕
 UE 5.3         | v2.4 🆕
@@ -23,7 +24,7 @@ In the following table, you can see the plugin versions supported on each engine
 
 Engine<br>Version  | Plugin<br>Version | BP  | AnimBP | Anim<br>Graph | State<br>Machine       | BT  | EQS | Project-Wide<br>cleaning
 --------------- | -------------- |---- | ------ | --------- | ------------------ | --- | ---| ---
-UE 5.5          | v2.4 🆕       | ✅ | ✅     | ✅        | ✅<sub>1</sub>    | ✅ | ✅ | ✅
+UE 5.5-5.6      | v2.4 🆕       | ✅ | ✅     | ✅        | ✅<sub>1</sub>    | ✅ | ✅ | ✅
 UE 5.3-5.4      | v2.4 🆕       | ✅ | ✅     | ✅        | ✅<sub>1</sub>    | ✅ | ⚠️<sub>1</sub> | ✅
 UE 4.27-5.2     | v2.4 🆕       | ✅ | ✅     | ✅        | ✅<sub>1</sub>    | ⚠️<sub>2</sub> | ⚠️<sub>1</sub> | ✅
 UE 4.25-4.26    | v1.5           | ✅ | ✅     | ❌        | ❌                | ❌  | ❌ | ❌
